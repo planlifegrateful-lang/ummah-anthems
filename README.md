@@ -28,10 +28,12 @@
 
 1. Open `Suno-Prompts/MASTER-SUNO-PROMPTS.txt`
 2. Copy the style prompt + paste the corresponding lyrics into Suno (Custom mode)
-3. Generate 2 versions of each track and pick the strongest
-4. Copy the sales page from `Sales-Assets/GUMROAD-SALES-PAGE.txt` into Gumroad or Payhip
-5. Set price to **$27** and publish
-6. Start Day 1 of the content calendar immediately
+3. Generate versions and select only the tracks you have rights to distribute
+4. Review the sales page and product files against the actual delivered bundle
+5. Choose a price only after checking comparable current listings and approving the offer
+6. Test the live checkout and delivery before promoting it
+
+**Historical pricing note:** The old $27 suggestion in earlier project notes is not a current approved price or verified listing.
 
 ---
 
